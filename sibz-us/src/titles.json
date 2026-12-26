@@ -1,0 +1,372 @@
+[
+  {
+    "id": "flying-panda",
+    "title": "Flying Panda",
+    "kind": "game",
+    "description": "Ride the winds through a Himalayan forest.",
+    "ages": "5–12",
+    "status": "released",
+    "release": 1,
+    "cover": ""
+  },
+  {
+    "id": "arnie",
+    "title": "Arnie The Indestructible Cookie",
+    "kind": "game",
+    "description": "A brave cookie and an extraordinary adventure.",
+    "ages": "6–12",
+    "status": "released",
+    "release": 1,
+    "cover": ""
+  },
+  {
+    "id": "ariana",
+    "title": "Ariana Dance",
+    "kind": "game",
+    "description": "Dance Academy, Battle and Adventure.",
+    "ages": "5–12",
+    "status": "released",
+    "release": 1,
+    "cover": ""
+  },
+  {
+    "id": "yukyukyuk",
+    "title": "Yuk!Yuk!Yuk!",
+    "kind": "game",
+    "description": "Learn comedy, tell jokes and make the crowd laugh.",
+    "ages": "6–12",
+    "status": "released",
+    "release": 1,
+    "cover": ""
+  },
+  {
+    "id": "xzander-beyond-the-door",
+    "title": "Xzander’s World: Beyond the Door",
+    "kind": "game",
+    "description": "Explore ten rooms, solve challenges and build your robot.",
+    "ages": "Family",
+    "status": "released",
+    "release": 1,
+    "cover": ""
+  },
+  {
+    "id": "battlex",
+    "title": "Battle X | Xzius’s Revenge",
+    "kind": "game",
+    "description": "Two-player spinner battles with arena upgrades and Xzius’s ultimate power.",
+    "ages": "Family",
+    "status": "released",
+    "release": 1,
+    "cover": ""
+  },
+  {
+    "id": "onpoint",
+    "title": "OnPoint",
+    "kind": "game",
+    "description": "Learn and teach ballet with Isis, then take her skills into everyday adventures.",
+    "ages": "Family",
+    "status": "released",
+    "release": 1,
+    "cover": ""
+  },
+  {
+    "id": "sword-of-the-spirit",
+    "title": "Sword of The Spirit",
+    "kind": "game",
+    "description": "Train with Xzavius, equip the armor of God and defend against shadows.",
+    "ages": "Family",
+    "status": "released",
+    "release": 1,
+    "cover": ""
+  },
+  {
+    "id": "aedan-and-the-lost-light",
+    "title": "Aedan and the Lost Light",
+    "description": "Explore the Lumen Vale, collect light crystals and awaken the ruined sanctuary.",
+    "ages": "8–14",
+    "kind": "game",
+    "status": "released",
+    "release": 1,
+    "cover": ""
+  },
+  {
+    "id": "cassidys-little-world",
+    "title": "Cassidy’s Little World",
+    "description": "Create a loving home, share responsibilities and balance family, rest and personal dreams.",
+    "ages": "Family",
+    "kind": "game",
+    "status": "released",
+    "release": 1,
+    "cover": ""
+  },
+  {
+    "id": "darius-run-for-it",
+    "title": "Darius: Run for It!",
+    "description": "Read the field, sidestep defenders and run through opportunities on and off the field.",
+    "ages": "8–14",
+    "kind": "game",
+    "status": "released",
+    "release": 1,
+    "cover": ""
+  },
+  {
+    "id": "donovan-unleash-the-beast",
+    "title": "Donovan: Unleash the Beast",
+    "description": "Master timing-based virtual training and unlock animal-inspired powers to rescue the city.",
+    "ages": "8–14",
+    "kind": "game",
+    "status": "released",
+    "release": 1,
+    "cover": ""
+  },
+  {
+    "id": "jade-heart-of-the-wild",
+    "title": "Jade: Heart of the Wild",
+    "description": "Restore the Thornwood by helping wild creatures with courage, compassion and patience.",
+    "ages": "6–12",
+    "kind": "game",
+    "status": "released",
+    "release": 1,
+    "cover": ""
+  },
+  {
+    "id": "judge-kloi",
+    "title": "Judge Kloi",
+    "description": "Investigate neighborhood mysteries, examine evidence and deliver thoughtful, fair judgments.",
+    "ages": "8–14",
+    "kind": "game",
+    "status": "released",
+    "release": 1,
+    "cover": ""
+  },
+  {
+    "id": "mimmys-manners",
+    "title": "Mimmy’s Manners",
+    "description": "Practice thoughtful manners across ten real-life settings and learn from everyday choices.",
+    "ages": "5–12",
+    "kind": "game",
+    "status": "released",
+    "release": 1,
+    "cover": ""
+  },
+  {
+    "id": "trinity-track-to-triumph",
+    "title": "Trinity: Track to Triumph",
+    "description": "Time your strides and jumps to compete in sprint, hurdles and long jump events.",
+    "ages": "8–14",
+    "kind": "game",
+    "status": "released",
+    "release": 1,
+    "cover": ""
+  },
+  {
+    "id": "yasmin-outsmart-the-grad",
+    "title": "Yasmin: Outsmart the Grad!",
+    "description": "Challenge a fictional college graduate in a fast-paced knowledge competition.",
+    "ages": "10+",
+    "kind": "game",
+    "status": "released",
+    "release": 1,
+    "cover": ""
+  },
+  {
+    "id": "zoes-ocean-odyssey",
+    "title": "Zoe’s Ocean Odyssey",
+    "description": "Explore the reef, document marine wildlife and restore the ocean habitat.",
+    "ages": "6–14",
+    "kind": "game",
+    "status": "released",
+    "release": 1,
+    "cover": ""
+  },
+  {
+    "id": "mari-melodies",
+    "title": "Mari Melodies",
+    "kind": "game",
+    "description": "In development.",
+    "ages": "TBD",
+    "status": "coming-soon",
+    "release": 0,
+    "cover": ""
+  },
+  {
+    "id": "discipline",
+    "title": "Discipline",
+    "kind": "game",
+    "description": "In development.",
+    "ages": "TBD",
+    "status": "coming-soon",
+    "release": 0,
+    "cover": ""
+  },
+  {
+    "id": "the-potty-train",
+    "title": "The Potty Train",
+    "kind": "game",
+    "description": "In development.",
+    "ages": "TBD",
+    "status": "coming-soon",
+    "release": 0,
+    "cover": ""
+  },
+  {
+    "id": "bully-brothers",
+    "title": "Bully Brothers",
+    "kind": "game",
+    "description": "In development.",
+    "ages": "TBD",
+    "status": "coming-soon",
+    "release": 0,
+    "cover": ""
+  },
+  {
+    "id": "all-the-marbles",
+    "title": "All The Marbles",
+    "kind": "game",
+    "description": "In development.",
+    "ages": "TBD",
+    "status": "coming-soon",
+    "release": 0,
+    "cover": ""
+  },
+  {
+    "id": "from-outside-the-building",
+    "title": "From Outside The Building",
+    "kind": "game",
+    "description": "In development.",
+    "ages": "TBD",
+    "status": "coming-soon",
+    "release": 0,
+    "cover": ""
+  },
+  {
+    "id": "fists-of-furry",
+    "title": "Fists Of Furry",
+    "kind": "game",
+    "description": "In development.",
+    "ages": "TBD",
+    "status": "coming-soon",
+    "release": 0,
+    "cover": ""
+  },
+  {
+    "id": "wildballz",
+    "title": "Wildballz",
+    "kind": "game",
+    "description": "In development.",
+    "ages": "TBD",
+    "status": "coming-soon",
+    "release": 0,
+    "cover": ""
+  },
+  {
+    "id": "fuggles",
+    "title": "Fuggles",
+    "kind": "game",
+    "description": "In development.",
+    "ages": "TBD",
+    "status": "coming-soon",
+    "release": 0,
+    "cover": ""
+  },
+  {
+    "id": "the-great-baker",
+    "title": "The Great Baker",
+    "kind": "game",
+    "description": "In development.",
+    "ages": "TBD",
+    "status": "coming-soon",
+    "release": 0,
+    "cover": ""
+  },
+  {
+    "id": "calebs-lemonaid",
+    "title": "Caleb's Lemonaid",
+    "kind": "game",
+    "description": "In development.",
+    "ages": "TBD",
+    "status": "coming-soon",
+    "release": 0,
+    "cover": ""
+  },
+  {
+    "id": "all-the-numbers",
+    "title": "All The Numbers",
+    "kind": "game",
+    "description": "In development.",
+    "ages": "TBD",
+    "status": "coming-soon",
+    "release": 0,
+    "cover": ""
+  },
+  {
+    "id": "wee-disciple",
+    "title": "Wee Disciple",
+    "kind": "game",
+    "description": "In development.",
+    "ages": "TBD",
+    "status": "coming-soon",
+    "release": 0,
+    "cover": ""
+  },
+  {
+    "id": "d2x-wrestling",
+    "title": "D2X Wrestling",
+    "kind": "game",
+    "description": "In development.",
+    "ages": "TBD",
+    "status": "coming-soon",
+    "release": 0,
+    "cover": ""
+  },
+  {
+    "id": "super-ball-wall",
+    "title": "Super Ball Wall",
+    "kind": "game",
+    "description": "In development.",
+    "ages": "TBD",
+    "status": "coming-soon",
+    "release": 0,
+    "cover": ""
+  },
+  {
+    "id": "shookie",
+    "title": "Shookie",
+    "kind": "game",
+    "description": "In development.",
+    "ages": "TBD",
+    "status": "coming-soon",
+    "release": 0,
+    "cover": ""
+  },
+  {
+    "id": "league-of-extraordinary-foods",
+    "title": "League of Extraordinary Foods",
+    "kind": "game",
+    "description": "In development.",
+    "ages": "TBD",
+    "status": "coming-soon",
+    "release": 0,
+    "cover": ""
+  },
+  {
+    "id": "daijah-vu",
+    "title": "Daijah Vu",
+    "kind": "game",
+    "description": "In development.",
+    "ages": "TBD",
+    "status": "coming-soon",
+    "release": 0,
+    "cover": ""
+  },
+  {
+    "id": "julianed",
+    "title": "Julianed",
+    "kind": "game",
+    "description": "In development.",
+    "ages": "TBD",
+    "status": "coming-soon",
+    "release": 0,
+    "cover": ""
+  }
+]

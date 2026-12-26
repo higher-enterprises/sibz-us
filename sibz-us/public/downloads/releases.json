@@ -1,0 +1,42 @@
+{
+  "version": "1.1",
+  "edition": "Family Games Edition",
+  "filename": "RedPanda-v1.1-Family-Games-Edition.zip",
+  "bytes": 125644826,
+  "sha256": "bb2e6888192f3ad7dd530bd5c7f6d81f62708f482792f6a7c435b620879090c1",
+  "mime": "application/zip",
+  "parts": [
+    {
+      "path": "/downloads/redpanda-family-1.1.part-00",
+      "bytes": 16777216
+    },
+    {
+      "path": "/downloads/redpanda-family-1.1.part-01",
+      "bytes": 16777216
+    },
+    {
+      "path": "/downloads/redpanda-family-1.1.part-02",
+      "bytes": 16777216
+    },
+    {
+      "path": "/downloads/redpanda-family-1.1.part-03",
+      "bytes": 16777216
+    },
+    {
+      "path": "/downloads/redpanda-family-1.1.part-04",
+      "bytes": 16777216
+    },
+    {
+      "path": "/downloads/redpanda-family-1.1.part-05",
+      "bytes": 16777216
+    },
+    {
+      "path": "/downloads/redpanda-family-1.1.part-06",
+      "bytes": 16777216
+    },
+    {
+      "path": "/downloads/redpanda-family-1.1.part-07",
+      "bytes": 8204314
+    }
+  ]
+}
