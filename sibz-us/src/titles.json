@@ -368,5 +368,35 @@
     "status": "coming-soon",
     "release": 0,
     "cover": ""
+  },
+  {
+    "id": "josh-in-space",
+    "title": "Josh In Space",
+    "kind": "game",
+    "description": "In development.",
+    "ages": "TBD",
+    "status": "coming-soon",
+    "release": 0,
+    "cover": "/assets/josh-in-space.webp"
+  },
+  {
+    "id": "shiloh-mansion",
+    "title": "Shiloh Mansion",
+    "kind": "game",
+    "description": "In development.",
+    "ages": "TBD",
+    "status": "coming-soon",
+    "release": 0,
+    "cover": "/assets/shiloh-mansion.webp"
+  },
+  {
+    "id": "the-narrow-path",
+    "title": "The Narrow Path",
+    "kind": "game",
+    "description": "In development.",
+    "ages": "TBD",
+    "status": "coming-soon",
+    "release": 0,
+    "cover": "/assets/the-narrow-path.webp"
   }
 ]

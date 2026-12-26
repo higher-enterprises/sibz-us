@@ -6,8 +6,8 @@ const read=(p)=>fs.readFileSync('dist'+p);
 const json=p=>JSON.parse(read(p));
 const playable=json('/assets/playable.json');
 const titles=json('/assets/seed.json'),released=titles.filter(t=>t.status==='released');
-assert.equal(titles.length,37);assert.equal(released.length,18);
-assert.equal(titles.filter(t=>t.status==='coming-soon').length,19);
+assert.equal(titles.length,40);assert.equal(released.length,18);
+assert.equal(titles.filter(t=>t.status==='coming-soon').length,22);
 assert.deepEqual(playable.map(t=>t.id).sort(),released.map(t=>t.id).sort());
 for(const game of playable){
  const payload=read(game.path+'index.html');
@@ -26,6 +26,7 @@ const expected={
 for(const [id,cover] of Object.entries(expected)){
  assert.ok(released.some(t=>t.id===id));assert.ok(read('/assets/'+cover+'.webp').length>1000);
 }
+for(const t of titles.filter(t=>t.status==='coming-soon')) assert.ok(read('/assets/'+t.id+'.webp').length>1000);
 const manifests={};
 for(const name of ['releases.json','windows-setup.json']){
  const manifest=manifests[name]=json('/downloads/'+name),sha=crypto.createHash('sha256');let bytes=0;
@@ -42,7 +43,7 @@ const ctx=vm.createContext({location:loc,document:{querySelector:element,querySe
 const source=read('/assets/site.js').toString();
 vm.runInContext(source.slice(0,source.indexOf('\n(async()=>{header();'))+'\nseed='+JSON.stringify(titles)+';titles=seed;playableIds=new Set('+JSON.stringify(playable.map(t=>t.id))+');',ctx);
 vm.runInContext('renderRoute()',ctx);
-assert.equal((element('#grid').innerHTML.match(/class="game-card"/g)||[]).length,37);
+assert.equal((element('#grid').innerHTML.match(/class="game-card"/g)||[]).length,40);
 vm.runInContext("filter='released';renderGrid()",ctx);
 assert.equal((element('#grid').innerHTML.match(/class="game-card"/g)||[]).length,18);
 for(const {id,path} of playable){
@@ -74,4 +75,6 @@ for(const [platform,name] of [[0,'windows-setup.json'],[1,'releases.json']]){
 loc.pathname='/games/mari-melodies/';loc.search='';
 vm.runInContext('renderRoute()',ctx);
 assert.doesNotMatch(element('#app').innerHTML,/href="\/play\//);
-console.log('PASS: 59 routes, 37 catalog titles, 18 released games with online and RedPanda play flows, 19 coming soon.');
+console.log('PASS: 62 routes, 40 catalog titles, 18 released games with online and RedPanda play flows, 22 coming soon.');
+
+const home=read('/index.html').toString();assert.equal((home.match(/class="game-card"/g)||[]).length,40);assert.equal((home.match(/class="rp-banner"/g)||[]).length,1);assert.equal((home.match(/Find your next adventure/g)||[]).length,1);assert.equal((home.match(/class="placeholder-art"/g)||[]).length,0);console.log('PASS: actual generated homepage contains 40 illustrated cards and exactly one banner and heading.');
