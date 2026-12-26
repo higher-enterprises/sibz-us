@@ -1,0 +1,42 @@
+{
+  "version": "1.0",
+  "edition": "Family Games Edition",
+  "filename": "RedPanda-Setup-1.0-Family-Edition-Windows.exe",
+  "bytes": 123999232,
+  "sha256": "dfd9469483caddef59bf89af9ffb6231d255a1297beb236520ec232a255d5e37",
+  "mime": "application/vnd.microsoft.portable-executable",
+  "parts": [
+    {
+      "path": "/downloads/windows-setup-family-1.0.part-00",
+      "bytes": 16777216
+    },
+    {
+      "path": "/downloads/windows-setup-family-1.0.part-01",
+      "bytes": 16777216
+    },
+    {
+      "path": "/downloads/windows-setup-family-1.0.part-02",
+      "bytes": 16777216
+    },
+    {
+      "path": "/downloads/windows-setup-family-1.0.part-03",
+      "bytes": 16777216
+    },
+    {
+      "path": "/downloads/windows-setup-family-1.0.part-04",
+      "bytes": 16777216
+    },
+    {
+      "path": "/downloads/windows-setup-family-1.0.part-05",
+      "bytes": 16777216
+    },
+    {
+      "path": "/downloads/windows-setup-family-1.0.part-06",
+      "bytes": 16777216
+    },
+    {
+      "path": "/downloads/windows-setup-family-1.0.part-07",
+      "bytes": 6558720
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "sibz-us",
+  "version": "1.0.2",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "node src/build.mjs && node preview.mjs --dev",
+    "build": "node src/build.mjs",
+    "start": "node preview.mjs",
+    "test": "node src/test.mjs"
+  }
+}
